@@ -1,0 +1,193 @@
+/* conteneur du tableau, selection par id (slide 25) */
+#table_container {
+  width: 80%; /* largeur en % (slide 56) */
+  margin: 30px auto; /* margin auto pour centrer (slide 58) */
+  font-family: Calibri, Arial, sans-serif; /* Calibri en premier (slide 41) */
+}
+
+/* selection par element (slide 24) */
+table {
+  width: 100%;
+  border-collapse: collapse; /* fusionner les bordures, slide 49 */
+}
+
+th {
+  background-color: #017eba; /* couleur de fond (slide 34) */
+  color: white; /* couleur du texte, slide 33 */
+  padding: 10px; /* padding (box model) vu dans le slide 53 */
+  border: 1px solid #e5e5e5; /* bordure (slide 48) */
+}
+
+td {
+  padding: 10px;
+  border: 1px solid #e5e5e5;
+}
+
+/* classes des colonnes, selection par class (slide 27) */
+.col_number {
+  width: 10%;
+  text-align: center; /* alignement du texte (slide 44) */
+}
+
+.col_text {
+  text-align: left;
+}
+
+.col_chkbox {
+  width: 10%;
+  text-align: center;
+}
+
+/* espace resume */
+#container_summary {
+  display: flex; /* flexbox (slide 93) */
+  justify-content: space-between; /* repartir les p sur la ligne, slide 94 */
+  background-color: #efefef;
+  padding: 0 10px;
+  font-size: 14px; /* taille du texte (slide 43) */
+  color: #555555;
+}
+
+/* les p dans container_summary : selection hierarchique (slide 29) */
+#container_summary p {
+  margin: 8px 0; /* margin vu dans le slide 54 */
+}
+
+/* formulaire */
+#form_container {
+  display: flex; /* label et champs sur la meme ligne (flexbox, slide 93) */
+  align-items: center; /* autres proprietes flexbox, slide 96 */
+  padding: 10px 0;
+}
+
+.form_group {
+  margin-right: 8px;
+}
+
+.form_label {
+  font-weight: bold;
+  font-size: 13px;
+  margin-right: 3px;
+}
+
+.form_field {
+  width: 160px;
+  padding: 5px;
+  border: 1px solid #aaaaaa;
+}
+
+/* etape 6 : cadre autour de l'application */
+#table_container {
+  border: 1px solid #e5e5e5;
+}
+
+#form_container {
+  padding: 10px;
+}
+
+/* boutons Console Tableau et Supprimer alignes a droite (flexbox, slides 93 et 94) */
+#container_btn {
+  display: flex;
+  justify-content: flex-end;
+  padding: 15px 10px;
+}
+
+#container_btn button {
+  margin-left: 10px;
+}
+
+/* classes des boutons (slide 27) : style commun puis une couleur pour chacun */
+.btn-add, .btn-del, .btn-consol, .btn-edit {
+  color: white;
+  font-weight: bold;
+  border: none;
+  padding: 7px 10px;
+}
+
+.btn-add {
+  background-color: #05b505;
+}
+
+.btn-consol {
+  background-color: #bb8b02;
+}
+
+.btn-del {
+  background-color: #ff0000;
+}
+
+.btn-edit {
+  background-color: #017eba;
+}
+
+/* Pages des formulaires */
+#page_form {
+  width: 80%;
+  margin: 30px auto;
+  padding: 20px;
+  border: 1px solid #e5e5e5;
+  font-family: Calibri, Arial, sans-serif;
+}
+
+/* Alignement des lignes du formulaire */
+.form_line {
+  display: flex;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+/* Alignement des labels */
+.form_label {
+  width: 80px;
+  font-weight: bold;
+  font-size: 13px;
+}
+
+/* Champs de saisie */
+.form_field {
+  width: 160px;
+  padding: 5px;
+  border: 1px solid #aaaaaa;
+}
+
+/* Boutons des formulaires */
+.form_buttons {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+/* Apparence commune des boutons */
+.btn-edit, .btn-blue {
+  display: inline-block;
+  color: white;
+  font-weight: bold;
+  text-decoration: none;
+  border: none;
+  padding: 7px 12px;
+  cursor: pointer;
+  font-family: Calibri, Arial, sans-serif;
+}
+
+/* Bouton bleu */
+.btn-blue {
+  background-color: #017eba;
+}
+
+/* Page d'affichage JSON */
+.form_page {
+  width: 80%;
+  margin: 30px auto;
+  padding: 20px;
+  border: 1px solid #e5e5e5;
+  font-family: Calibri, Arial, sans-serif;
+}
+
+/* Zone du JSON */
+.form_page pre {
+  background-color: #efefef;
+  padding: 15px;
+  overflow-x: auto;
+  font-size: 14px;
+}
+
